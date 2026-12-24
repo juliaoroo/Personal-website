@@ -24,18 +24,46 @@ body, html {
 
   /*seccions*/
 
-  footer{
-    width: auto;
-    height:auto;
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: transparent;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background-image: url(../images/toroflowerswp.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+footer {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: auto;
+
     color: black;
     background-color: #f7aace;
     padding: 5px;
-    
-  }
+}
 
 header{
     background-color: rgba(255, 151, 205, 0.8);
-    height: 9.2%;
+    height: auto;
     width: 46%;
     position: fixed;
     left: 27%;
@@ -75,16 +103,18 @@ nav ul li a {
 nav ul li a:hover {
     background: #ffdaeb
 }
-  
-#principal{
+
+#principal {
+    width: min(90%, 850px);
+    box-sizing: border-box;
+
+    margin: 30px auto;
+
     border-style: double;
     border-color: rgb(75, 32, 41);
     border-width: 10px;
-    height: auto;
-    width: 45%;
+
     background-color: rgb(253, 233, 248);
-    margin-left: auto;
-    margin-right: auto;
     padding-bottom: 2%;
 }
 
